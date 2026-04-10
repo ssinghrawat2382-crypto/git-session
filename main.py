@@ -21,6 +21,10 @@ def is_prime(n):
         i += 6
     return True
 
+def is_even(n):
+    """Check if a number is even."""
+    return n % 2 == 0
+
 # Example usage
 if __name__ == "__main__":
     number = int(input("Enter a number to check if it's prime: "))
@@ -28,3 +32,8 @@ if __name__ == "__main__":
         print(f"{number} is a prime number.")
     else:
         print(f"{number} is not a prime number.")
+
+    if is_even(number):
+        print(f"{number} is an even number.")
+    else:
+        print(f"{number} is an odd number.")
